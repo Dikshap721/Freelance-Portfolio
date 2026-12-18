@@ -7,7 +7,7 @@ const projects = [
     name: 'Student Management System',
     type: 'FULL STACK WEB APPLICATION',
     description:
-      'A role-based student management platform with student, teacher and admin dashboards, CRUD operations, search and pagination.',
+      'A full-stack student management platform with role-based Admin, Teacher and Student dashboards, academic record management, student profile updates, document uploads, verification workflows, search and pagination.',
     tech: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
     github: 'https://github.com/Dikshap721/Student-Management-System',
   },
